@@ -1,0 +1,1 @@
+/home/wiseup/.config/omarchy/current/theme/neovim.lua
